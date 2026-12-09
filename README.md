@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Привет! Меня зовут Нургуль
 
-<!--
-**nurgulshynybekova9-dev/nurgulshynybekova9-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 О себе
 
-Here are some ideas to get you started:
+Имею экономическое образование (магистр экономических наук) и опыт работы в сфере финансов, экономики и финансовой аналитики.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+В профессиональной деятельности занималась анализом финансово-хозяйственной деятельности компаний, план-фактным анализом, подготовкой управленческой отчётности и анализом ключевых показателей эффективности (KPI).
+
+В настоящее время изучаю Data Science и осваиваю инструменты анализа данных на Python. Хочу объединить накопленный опыт в финансах с современными технологиями обработки и анализа данных для решения практических бизнес-задач.
+
+### 💻 Инструменты и технологии
+
+**Изучаю и осваиваю:**
+- Python
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- Jupyter Notebook
+- Git и GitHub
+
+**Ранее изучала и использовала:**
+- Microsoft Excel
+- Microsoft Power BI
+
+### ⚡ В настоящее время
+
+- Продолжаю изучать Python и основы анализа данных.
+- Повторяю работу с Pandas и библиотеками визуализации Matplotlib и Seaborn.
+- Практикуюсь на учебных проектах и постепенно формирую портфолио на GitHub.
+
+### 📁 Мои проекты
+
+**1. [Data Cleaning Project](https://github.com/nurgulshynybekova9-dev/DataCleaningProject)**
+
+Учебный проект по исследованию и подготовке данных: первичный анализ, обработка пропусков, выявление выбросов и проверка качества данных.
+
+**2. [Churn Analysis Project](https://github.com/nurgulshynybekova9-dev/ChurnAnalysisProject)**
+
+Проект по анализу оттока клиентов.
+
+### 🎯 Моя цель
+
+Развиваться в направлении анализа данных и применять инструменты Data Science для решения задач финансово-экономического анализа бизнеса.
